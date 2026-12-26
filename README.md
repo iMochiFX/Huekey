@@ -10,3 +10,4 @@ Note: If you are offended by Apps built with the help of AI, Its ok I understand
       You can choose to **Use i**t or **Not** but I make apps i wish i had when I were Offline
 
       Thank you, Much Love❤️
+<img width="1472" height="908" alt="image" src="https://github.com/user-attachments/assets/74fec4af-fb22-4438-8270-75c5c3a02a57" />
